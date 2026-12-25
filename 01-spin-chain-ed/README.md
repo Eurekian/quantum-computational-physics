@@ -1,10 +1,10 @@
-# 01 · 三格点开链 Heisenberg 模型（严格对角化）
+# 01 · 3-Site Open-Chain Heisenberg Model (Exact Diagonalization)
 
-配套网页笔记：[三格点开链 Heisenberg 模型](https://eurekian.github.io/physics/spin-chain-exact-diagonalization/)
+Companion web note: [3-Site Open-Chain Heisenberg Model](https://eurekian.github.io/physics/spin-chain-exact-diagonalization/)
 
-仅依赖 `numpy` 与 Python 标准库，通过 `np.kron` 单点嵌入、升降算符展开与 `np.linalg.eigh` 求解自旋-$1/2$ 开链最近邻海森堡模型的全谱、简并度与基态总自旋平方期望 $\langle S_{\mathrm{tot}}^2 \rangle$，附 11 项零第三方依赖单元测试。
+Pure `numpy` + Python standard library implementation using single-site `np.kron` embedding, raising/lowering operator expansion, and `np.linalg.eigh` to compute the full spectrum, degeneracies, and subspace-averaged ground-state $\langle S_{\mathrm{tot}}^2 \rangle$ of the spin-$1/2$ open-chain Heisenberg model, accompanied by 11 zero-dependency unit tests.
 
-## 运行方式
+## Usage
 
 ```bash
 python3 tests/test_spin_chain.py
