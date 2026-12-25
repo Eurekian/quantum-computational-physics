@@ -273,7 +273,7 @@ def _manual_sign_checks(H: np.ndarray, t: float = 1.0) -> list[tuple[str, str, b
 
     推导均按本文件约定：交错位序 + 产生算符按模式号升序的正则串。
     每例两步符号分别计算后连乘（与 hop_composite 同路径，但期望值手算写死，
-    故能抓实现/约定层面的符号错误）。逐步推导全文见 reports/03_testing_report.md。
+    故能抓实现/约定层面的符号错误）。逐步推导全文见 unit test derivations。
 
     返回 [(例名, 手算结论, 是否通过, 实测描述)]。
     """

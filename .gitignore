@@ -8,3 +8,9 @@ venv/
 *.egg-info/
 results/
 figures/
+logs/
+*.so
+*.dylib
+*.dll
+*.o
+
