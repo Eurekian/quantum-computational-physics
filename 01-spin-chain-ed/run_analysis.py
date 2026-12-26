@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """主分析脚本：三站点自旋-1/2 开链的谱分析。
 
 执行流程：

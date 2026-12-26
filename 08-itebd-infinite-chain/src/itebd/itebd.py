@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """iTEBD 算法主循环：状态、单窗口更新、sweep、τ 退火 —— 对应核心步骤。
 
 Trotter 分解（约定）：一阶，H = H_0+H_1+H_2，H_r = Σ_m ĥ(3m+r, 3m+r+1, 3m+r+2)；

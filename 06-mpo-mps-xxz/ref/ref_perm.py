@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """独立实现：整数基 ↔ 张量平铺序置换（与 src/basis.py 零共享、路径不同）。
 
 约定（conventions 0.3 锁定 L1–L3，此处仅引用文字约定、不引用 src 代码）：

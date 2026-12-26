@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """基矢、自旋算符与 L3 整数基↔张量平铺序转换（约定锁定见 conventions_交付物.md 0.3）。
 
 两套表示（互补+位序反转，全基准实验最大的坑）：

@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """MPS/states/schmidt 测试（校检 C-F/C-G/C-H/C-I/C-J；锚点来自 conventions 基准表）。"""
 import numpy as np
 import pytest

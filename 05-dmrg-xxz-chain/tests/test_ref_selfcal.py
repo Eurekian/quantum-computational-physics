@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """独立实现（独立模块）自校准测试：锚点全部为解析已知值，不引用 src。
 
 目的：在 ref 与 src 对拍之前，先证明 ref 这套"逐比特构造矩阵元"的独立实现

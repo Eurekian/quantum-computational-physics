@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """生产任务编排：3.1 / 3.2 / 校检1-5 / 拓展实验 1-2 的数据与图（全部带参数戳）。"""
 from __future__ import annotations
 import json

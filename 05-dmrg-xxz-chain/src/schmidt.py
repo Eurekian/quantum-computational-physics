@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Schmidt 分解、纠缠熵与两种截断（密度矩阵 vs 能量/NRG）的对比层。
 
 覆盖基准实验核心实验 2（两种截断对比的核心计算）、校检 2 的 S(l) 剖面部分、

@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """ref_ed.py —— 独立实现 的独立参考实现（ED，逐比特构造矩阵元）。
 
 独立性声明（对拍仲裁的前提）

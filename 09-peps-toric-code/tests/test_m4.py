@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """M4 测试：3.4 拓扑纠缠熵——七熵、γ=ln2、平移不变、次可加性（校检5/6）、疑义A 裁决。"""
 from __future__ import annotations
 

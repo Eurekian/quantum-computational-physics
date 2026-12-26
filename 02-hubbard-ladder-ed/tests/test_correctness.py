@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """tests/test_correctness.py — 计分校检套件（T08：规划 §3 C1–C13 落地）。
 
 独立性约定：

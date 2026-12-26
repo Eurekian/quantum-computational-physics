@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """One periodic chain with caller-specified parameters. Prints JSON to stdout."""
 from __future__ import annotations
 import argparse

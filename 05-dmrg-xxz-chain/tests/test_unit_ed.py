@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """ED 基础层单元测试：算符定义、锚定值、四口径互检、扇区基、确定性 IO。
 
 覆盖对象（conventions API specification 独立实现 部分）：

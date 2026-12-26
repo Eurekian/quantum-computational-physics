@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """tests/test_mutation.py — 变异测试协议（T15：规划 §3 C11，M1–M9）。
 
 协议：

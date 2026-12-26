@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """MPO 模块测试：C1（MPO==ED）、C1b（非对称探针）、C9（算符 Schmidt 秩）、
 C12（路径计数）、C13（约定翻转）、C8（mutant 元校检）。"""
 import numpy as np

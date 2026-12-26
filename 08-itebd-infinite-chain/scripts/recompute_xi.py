@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """重算拓展实验 1 的 ξ(g)：规范不变的关联函数拟合（替代原先的本征值比法）。
 同时记录各 g 的 σx 关联函数，供图 5 使用。
 """

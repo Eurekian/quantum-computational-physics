@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """NRG 经典对照演示：White–Noack"粒子在盒"问题上标准 NRG 的失败与 fixed-free 修复。
 
 复现标准（module 幻灯片第 4–11 页；S. R. White & R. M. Noack, PRL 68, 3487 (1992)）

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """零依赖测试运行器：收集 test_*.py 中 test_* 函数，顺序执行并汇总。"""
 from __future__ import annotations
 

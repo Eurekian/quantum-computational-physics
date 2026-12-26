@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """几何与索引（约定 C3/C4/C5）。
 
 边记号 (x, y, mu)，mu in {'h','v'}。

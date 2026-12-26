@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """观测量算符模块。
 
 全部算符在**单个 (N↑,N↓) 块内**构造（稠密 dim×dim 矩阵，dim ≤ 400）：

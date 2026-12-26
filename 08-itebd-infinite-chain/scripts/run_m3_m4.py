@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """M3+M4 生产运行：校检1–6 数值、3.1(d) 精度实验、3.2(d)(e) 数据、
 3.3 主结果与收敛分析、3.4 Ds 扫描与异常多种子实验。
 

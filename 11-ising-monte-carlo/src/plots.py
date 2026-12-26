@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """plots.py -- all figures.  Each figure is checked for text-bbox overlaps and
 reported in results/fig_checks.json (objective visual gate)."""
 from __future__ import annotations

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Objective figure audit: (1) text bounding-box overlap/clipping,
 (2) plotted arrays re-derived independently from the result tables.
 """

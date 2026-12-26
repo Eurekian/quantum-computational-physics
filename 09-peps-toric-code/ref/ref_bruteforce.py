@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """独立参考实现 2：2^N 暴力枚举闭圈构型 + 同调扇区计数。
 
 与 src 零共享代码：几何自建、逐边提取比特（(b >> i) & 1，不用 popcount 掩码），

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """单元测试：自旋链核心模块 src/spin_chain.py。
 
 实现核心单元测试套件（每项一个 test_ 前缀函数）。

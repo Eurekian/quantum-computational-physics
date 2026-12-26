@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """End-to-end pipeline: mandatory tasks 1-6, optional tasks 1-4, checks.
 
 Usage (from the workspace root)::

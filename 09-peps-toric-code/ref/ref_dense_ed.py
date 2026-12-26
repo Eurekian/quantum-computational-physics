@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """独立参考实现 1：Kronecker 直积直接构造 H + Lanczos/稠密对角化。
 
 与 src 零共享代码：几何自建（按顶点对的排序键去重，边序与 src 不同），

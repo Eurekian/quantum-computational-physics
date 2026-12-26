@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """src 侧 ED：稠密 H（张量平铺序，用于与 MPO 逐元素对拍）与扇区 ED（基态）。
 
 两条互相独立的 src 内部实现（再加 ref/ 的第三条，构成三源）：

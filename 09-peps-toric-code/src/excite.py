@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """激发态：z 粒子对与弦的不可观测性（规格 3.3）。
 
 |Ψ_z> = prod_{j in t'} sigma^z_j |G>，t' 为原格边上的开路径。

@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """basis.py 单元测试（校检 C-P 的 src 侧：置换幂等+抽样对定义式）。"""
 import numpy as np
 import pytest

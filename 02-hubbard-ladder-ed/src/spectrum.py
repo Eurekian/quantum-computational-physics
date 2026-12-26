@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """谱工具模块：分块对角化、简并簇聚类、全局谱合成与最低 k 态。
 
 设计要点：

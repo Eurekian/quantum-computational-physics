@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """mutant 注入测试：故意把代码改错，校检必须失败（基准实验 §2.4 的"非平凡性自检"）。
 
 每个 mutant 对应规格列出的错误类型：

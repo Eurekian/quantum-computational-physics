@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Unit tests for src/hamiltonian.py (conventions, stage A).
 
 The heavy weapon is test_sector_spectrum_vs_independent_dense_ed: src's

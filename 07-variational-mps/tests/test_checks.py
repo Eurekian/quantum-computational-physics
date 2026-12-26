@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """校检的校检（C8/C13）：每个 mutant 必须使至少一条校检失败。
 
 规划表（STEP1 §4）承诺的完整 mutant 矩阵集中在此，避免散落在各测试文件里被遗漏。

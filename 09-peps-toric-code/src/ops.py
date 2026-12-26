@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """X 基底下的位掩码算符、期望值与精确（GF(2)）交换子判定（约定 C1/C2）。
 
 实现要点：

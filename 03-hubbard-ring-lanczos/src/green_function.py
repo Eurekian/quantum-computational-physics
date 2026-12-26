@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """连分数 resolvent：[(z - H)^{-1}]_{00} 的正确实现、直接求解基准与两个教学用错误版本。
 
 反向递归算法：

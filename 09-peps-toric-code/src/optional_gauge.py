@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """拓展实验 3：toric code ↔ Z2 格点规范理论，基态简并度 4^g 的组合验证。
 
 映射（文档详述）：

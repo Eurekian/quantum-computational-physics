@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """ED 模块测试：conventions 表 A 锚点复现（C10 的 ED 部分）。"""
 import numpy as np
 import pytest

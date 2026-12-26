@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Formal validation checks C1--C5 (moderate statistics; the production run
 uses the full sizes).  Each assertion corresponds to a row of conventions summary.
 """

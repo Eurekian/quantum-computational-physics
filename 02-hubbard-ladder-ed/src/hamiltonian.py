@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """分块哈密顿量构造模块。
 
 H = −t Σ_{⟨ij⟩,σ} (c†_{iσ}c_{jσ} + h.c.)    跃迁项（7 键 × 2 自旋 × 2 方向）

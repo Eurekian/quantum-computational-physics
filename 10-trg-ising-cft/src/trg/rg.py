@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """TRG 本体：SVD 变形+截断（简并簇整取 + Z2 宇称纯化）、2x2 粗粒化、重整化（约定 P6-P9, N2-N3）。
 
 算法要点（与 refs/conventions.md 对应）：

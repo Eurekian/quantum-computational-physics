@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """模型参数数据类：N、J1、J2、delta、pbc 的统一载体（不可变、可校验、可盖章）。
 
 约定（standard conventions）：J1>0；N 为格点数；delta 为 XXZ 各向异性；

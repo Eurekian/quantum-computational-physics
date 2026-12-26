@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """自旋-1/2 开链（最近邻海森堡模型）核心模块。
 
 物理模型（J=1，hbar=1）：

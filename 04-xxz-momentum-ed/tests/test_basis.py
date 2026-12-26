@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Unit tests for src/basis.py (conventions, stage A).
 
 Calibrated against the independent loop-based rotation of the lecture notes

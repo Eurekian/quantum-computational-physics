@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """精确对角化（ED）工具：基态求解、能量方差、厄米性缺陷。
 
 约定（standard conventions）：稀疏/LinearOperator 求基态一律

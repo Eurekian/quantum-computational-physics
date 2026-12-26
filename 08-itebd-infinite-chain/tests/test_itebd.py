@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """iTEBD 主线对拍（校检1/2/4/5 + 主结果 + 厄米性）——全部 slow（长退火），
 
 能量与观测量一律经 observables_all 在收敛态上重算（不信任 anneal 自报 history，

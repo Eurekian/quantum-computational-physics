@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """src ↔ ref 交叉对拍（校检 C-A / C-D / C-P 的交叉部分）。
 
 本文件同时 import src 与 ref：src 的张量平铺序 dense_h 经 src.basis.s_array

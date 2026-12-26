@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """拓展实验 1：周期边界（PBC）变分 MPS —— 广义本征问题 H_eff X = E N_eff X。
 
 要点（文献 + 基准实验拓展实验 1）：

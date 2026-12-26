@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Mutant kill matrix: each injected defect must trip at least one check.
 
 Each detector returns a *score*; the check fires when score > threshold.

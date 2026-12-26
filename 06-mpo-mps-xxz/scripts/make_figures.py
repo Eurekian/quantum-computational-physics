@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """生成全部图（F1-F5），只读 results/*.json（数据同源），并做文本包围盒重叠检测。
 
 跑法：python3 scripts/make_figures.py [--check]

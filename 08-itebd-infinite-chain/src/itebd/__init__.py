@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """src.itebd -- iTEBD implementation package for infinite 1D spin chains.
 
 三临界 Ising 模型（式(1)）：

@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """拓展实验 1–4 的统一产出（结果 + 参数戳），供 engine 与报告引用。
 
 拓展实验 1 PBC：广义本征本实现 + 与 PBC ED 对照 + cond(N_eff) + 忽略 N_eff 的误差

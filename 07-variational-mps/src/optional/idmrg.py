@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """拓展实验 4：iDMRG（2-site 单元，无限均匀 MPS）。
 
 做法（标准第 20–21 页）：

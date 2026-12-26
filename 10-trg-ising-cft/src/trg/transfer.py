@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """转移矩阵与 CFT 数据（核心步骤，约定 P8-P10）。
 
 两个对象（严格区分，均有机器精度级验证）：

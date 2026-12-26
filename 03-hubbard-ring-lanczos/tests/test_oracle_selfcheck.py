@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """test_oracle_selfcheck.py — oracle 参考实现自身的独立自检（不依赖 src）。
 
 验证独立构造能复现高精度基准值（E0=-4.60352629998919、w_add=w_rem=8、μ=2），

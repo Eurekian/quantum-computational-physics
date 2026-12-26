@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """一键全流程：核心实验 1-4、校检 1-3、拓展实验 1-3(+附加问)、附加①-⑤。
 
 跑法：python3 scripts/run_all.py

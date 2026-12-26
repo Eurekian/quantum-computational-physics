@@ -15,3 +15,7 @@ python3 -m pytest tests/
 # Run production simulations
 python3 -m src.run_production
 ```
+
+## License
+
+Copyright (c) 2026 Eurekian. Released under [CC BY-NC-SA 4.0](../LICENSE) — for personal study and academic exchange only; commercial use is prohibited (仅限个人学习与学术交流，严禁商用).

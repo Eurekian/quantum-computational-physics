@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """test_spectra.py — 谱函数 / 总态密度独立测试。
 
 针对错误类别：α² 漏乘（B3）、目标块错（B4）、z 符号错（B5）、μ 公式错、矩校检错。

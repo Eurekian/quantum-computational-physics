@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """mutant 失败矩阵（校检 C7：每个 mutant 至少被一条校检抓住，否则该检无效）。
 
 轻量参数：anneal(g, Ds=6, taus=(0.1,), max_iter=300)（短退火）。

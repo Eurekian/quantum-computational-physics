@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """test_lanczos.py — Lanczos 三对角化独立测试。
 
 针对错误类别：三项递推漏项（B1，错误时残差 O(1)）、正交性丢失（B11）、

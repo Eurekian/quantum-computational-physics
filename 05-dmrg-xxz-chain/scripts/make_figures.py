@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """从 results/*.json 生成 figures/ 下全部 9 组结果图（每组 .pdf + .png@150dpi）。
 
 用法：

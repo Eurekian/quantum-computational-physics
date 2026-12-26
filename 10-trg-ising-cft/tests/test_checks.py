@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """校检 1-5 + M1/M2 闸门 + 独立参考对拍（pytest）。
 
 每条测试注明：校什么 / 期望 / 针对的错误类型（与 conventions 校检矩阵对应）。

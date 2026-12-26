@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """独立实现（第2步纪律：测试代码先在解析已知的小体系自证，再上岗）。
 
 校准锚点全部来自解析或双重验证过的 ED 值（conventions 表 A）。

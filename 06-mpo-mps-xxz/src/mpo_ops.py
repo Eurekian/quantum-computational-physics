@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """MPO 的作用与期望值（核心实验 3）：逐格点收缩，禁止拼大矩阵。
 
 收缩顺序（报告与 apply_cost 实测依据）：

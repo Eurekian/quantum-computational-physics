@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """传统 DMRG 主算法：超块单步、infinite 生长、finite sweep。
 
 物理与数值约定：standard conventions。两条核验不变式在本模块落实：

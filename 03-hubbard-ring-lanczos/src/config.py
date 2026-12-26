@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """全局配置：Hubbard 参数数据类、随机种子与目录约定。
 
 所有物理参数（N, t, U, eta）一律通过 HubbardParameters 传入，

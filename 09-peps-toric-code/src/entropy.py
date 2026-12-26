@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """纠缠熵（Schmidt 分解 / SVD 路线）与 Kitaev–Preskill 拓扑纠缠熵（规格 3.4）。
 
 S_X 由波函数直接计算：把区域 X 的比特排成矩阵行指标后做 SVD，

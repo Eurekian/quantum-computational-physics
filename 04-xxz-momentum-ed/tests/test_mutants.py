@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Mutant suite M1-M12 (conventions): each injected defect must turn at
 least one *designated* check red while the healthy baseline stays green.
 

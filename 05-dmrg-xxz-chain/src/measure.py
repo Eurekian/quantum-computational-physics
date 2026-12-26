@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """测量遍：从收敛的块链上提取键强 <S_j·S_{j+1}> 与纠缠熵剖面 S(l)。
 
 设计：纯对角化测量（不改动任何块）——对每个双格点位置 j(=sys 块长, 0..N-2)，

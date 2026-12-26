@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """N=16 reference-value assertions (conventions / lecture notes appendix D).
 
 Every number below is an *external* reference (reference implementation

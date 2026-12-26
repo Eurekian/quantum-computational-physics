@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """基准与对称性工具：U=0 解析态密度（最强校检）与平移对称性判据。
 
 U=0 时模型退化为自由费米子，总态密度必须严格等于

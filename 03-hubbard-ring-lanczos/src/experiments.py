@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """8 项数值实验驱动器：每项返回结构化结果字典并落盘。
 
 约定：所有校检都登记进 CheckRegistry；稠密对角化只出现在校检/对比路径

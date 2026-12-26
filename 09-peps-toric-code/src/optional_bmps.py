@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """拓展实验 2：Boundary MPS——PEPS 的逐行收缩与截断。
 
 双层网络 ⟨ψ|ψ⟩ 中，C⊗C† 的 δ 结构把 D^{2Lx}=64 维的双层键塌缩到对角扇区

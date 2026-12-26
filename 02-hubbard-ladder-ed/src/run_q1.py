@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """快速验证脚本：核心模块内联自检 + (3,3) 半填充块低能谱计算。
 
 用法：python3 src/run_q1.py（在任意当前目录下均可运行）。

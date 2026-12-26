@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """One Monte Carlo point = equilibration + measurement (drives the C++ core)."""
 from __future__ import annotations
 

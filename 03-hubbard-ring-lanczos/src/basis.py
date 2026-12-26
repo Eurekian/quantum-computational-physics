@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """分块基矢：固定 (N_up, N_down) 的费米子基与 O(1) 查找表。
 
 比特编码约定：

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Exact diagonalization in the grand-canonical Fock space.
 
 Mode ordering: spin-block, modes p=0..N-1 are spin up on sites 0..N-1,

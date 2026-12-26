@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """闭圈构型的 GF(2) 构造、同调扇区、基态子空间与 W 算符对角化（规格 3.1(b)/3.2）。
 
 - 圈空间 = 顶点-边关联矩阵在 GF(2) 下的零空间（每个顶点一个约束，约束总和为 0，

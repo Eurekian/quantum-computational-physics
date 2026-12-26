@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """块算符与超块层（开边界 J1-J2 XXZ 链传统 DMRG）。
 
 严格实现 standard conventions 的约定：

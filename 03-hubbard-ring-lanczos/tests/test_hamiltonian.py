@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """test_hamiltonian.py — 哈密顿量独立对拍测试（核心交叉验证）。
 
 针对错误类别：键漏项、h.c. 漏项、U 项错、费米子符号错、自旋放错位、t/U 参数写死。

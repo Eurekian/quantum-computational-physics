@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Check C2: high-temperature <n> against beta*Nb*(1/4 + 3 beta/16) and ED."""
 import numpy as np
 import pytest

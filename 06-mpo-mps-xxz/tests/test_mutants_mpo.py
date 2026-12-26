@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """mutant 元校检（C-E）：每种 mutant 必须让至少一条校检变红，且红的方式符合声明。
 
 基准实验要求 2.3：一个「即使 H 写错了也照样通过」的检查不算校检——本文件逐条验证

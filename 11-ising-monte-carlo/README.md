@@ -13,3 +13,7 @@ python3 -m pytest tests/
 # Run validation and finite-size scaling pipeline
 python3 -m src.run_all --help
 ```
+
+## License
+
+Copyright (c) 2026 Eurekian. Released under [CC BY-NC-SA 4.0](../LICENSE) — for personal study and academic exchange only; commercial use is prohibited (仅限个人学习与学术交流，严禁商用).

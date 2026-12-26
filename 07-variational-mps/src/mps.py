@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """MPS 核心：初态、正则形式（QR/LQ）、环境、有效哈密顿量、1-site/2-site 变分扫描。
 
 锁定约定（conventions §0.3）：

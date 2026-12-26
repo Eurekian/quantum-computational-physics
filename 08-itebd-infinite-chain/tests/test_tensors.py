@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """src itebd.tensors 对拍（C9）+ 校检3（单位门保真度）+ 3.2(d) 规范三写法重建。
 
 随机 Θ 构造要点：Θ 由随机 Vidal 组分（T (6,2,6) + 正随机 G）拼成——canonical 结构

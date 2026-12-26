@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Rerun production twice in temporary directories and audit the bytes.
 
 Use --archive to compare against a different verified results directory.

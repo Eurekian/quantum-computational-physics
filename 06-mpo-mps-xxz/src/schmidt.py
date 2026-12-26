@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """态 Schmidt 分解（密度矩阵口径=mps 的第二独立口径）与算符 Schmidt 秩（D_mpo 下界）。
 """
 from __future__ import annotations

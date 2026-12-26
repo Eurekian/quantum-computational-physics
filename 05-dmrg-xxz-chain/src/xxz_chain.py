@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """J1-J2 XXZ 链哈密顿量的多种构造口径（约定见 standard conventions-C2）。
 
 四种口径

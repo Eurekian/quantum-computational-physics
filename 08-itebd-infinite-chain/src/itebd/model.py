@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """窗口哈密顿量与虚时演化门 —— 对应核心步骤–(d)。
 
 模型（式(1)，约定）：

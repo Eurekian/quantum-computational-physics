@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """tests/harness.py — 零第三方依赖的轻量测试框架。
 
 无 pytest（实测环境不可用，规划 §4.1 已定）：

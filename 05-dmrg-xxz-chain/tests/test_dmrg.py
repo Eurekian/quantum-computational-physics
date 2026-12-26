@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """DMRG 核心测试（主控所有）。
 
 覆盖校检矩阵：#10（不截断=ED）、#11（χ=exact 重构波函数与 ED 重叠）、#13（χ=32 对拍

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """src(itebd 包) 访问兼容层 —— 仅被 test_*.py 使用（ref_impl.py 绝不 import 本模块）。
 
 规划表 B 节只冻结了函数签名，未冻结：函数挂在包顶层还是子模块、State 的字段名、

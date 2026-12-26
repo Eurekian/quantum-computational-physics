@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """ctypes binding + build helper for the C++ SSE core.
 
 Contract (frozen): see architecture specification and src/sse_core.h.

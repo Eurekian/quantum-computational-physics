@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """test_basis.py — 基矢模块独立测试。
 
 针对错误类别：查找表错位、排序不唯一、维度公式错、popcount 表错。

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """harness.py — 测试基础设施：src 惰性导入 + 轻量测试运行器（免 pytest 依赖）。
 
 每个测试文件可：

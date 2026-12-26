@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """独立实现 ED（整数基直装，与 src/ed.py 零共享、实现路径不同）。
 
 基矢约定（conventions 0.3 L2）：整数 s = Σ_j b_j 2^j，比特 j=格点 j（格点 0=最低位），

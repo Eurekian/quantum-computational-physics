@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """M1 测试：lattice / ops / peps / ground + 独立参考对拍 + 突变注入（校检矩阵 M1 子集）。
 
 校检编号对照规格：C1=校检1（A_v/B_p 全 +1）、C2=校检2（PEPS↔枚举）、

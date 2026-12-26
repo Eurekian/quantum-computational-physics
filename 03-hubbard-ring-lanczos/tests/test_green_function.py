@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """test_green_function.py — 连分数 resolvent 独立测试。
 
 针对错误类别：连分数正向递归（B2）、丢最深层 a_M（B2 off-by-one）、层数与 M 不一致。

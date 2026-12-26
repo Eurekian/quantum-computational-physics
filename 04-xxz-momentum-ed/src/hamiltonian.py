@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Sparse Hamiltonian of the J1-J2 XXZ ring + Zeeman diagonal.
 
 Matrix elements (module conventions, model definition):

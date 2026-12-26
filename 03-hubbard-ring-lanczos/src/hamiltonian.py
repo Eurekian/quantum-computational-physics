@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Hubbard 环哈密顿量：matrix-free apply + 显式稀疏矩阵（仅校检/直接求解用）。
 
 H = -t * sum_{j,sigma} (c†_{j,sigma} c_{j+1,sigma} + h.c.) + U * sum_j n_{j,up} n_{j,down}

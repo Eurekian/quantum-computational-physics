@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Diagonalisation helpers: Lanczos (eigsh) in U(1) sectors, dense spectra of
 momentum blocks, and reconstruction of sector vectors from block eigenvectors.
 

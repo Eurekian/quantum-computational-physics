@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """validation.py -- the five compulsory validation checks (C1..C5) plus an
 equilibration diagnostic.  Returns plain dicts; written to CSV by run_all.
 

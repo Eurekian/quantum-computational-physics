@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """拓展实验 1：编织相位。z 粒子（顶点，σz 开弦端点）绕 x 粒子（面，σx 对偶开弦端点）
 转一整圈，波函数获得相位 -1（文献推导的数值验证）。
 

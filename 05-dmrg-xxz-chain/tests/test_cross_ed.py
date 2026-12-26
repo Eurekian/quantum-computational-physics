@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """src↔ref 双源对拍测试（所有者：独立实现；tests/ 允许同时 import src 与 ref）。
 
 对拍哲学

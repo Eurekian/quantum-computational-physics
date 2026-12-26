@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """MPO 构造与收缩的正确性测试（校检 C-A/C-B/C-C/C-D 与标准校准例）。"""
 import numpy as np
 import pytest

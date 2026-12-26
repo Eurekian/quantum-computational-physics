@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """锁定约定（C1-C15）与版本戳。详见 conventions
 
 C1  模型（按规格，与文献相差逐边 Hadamard，酉等价）：

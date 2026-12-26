@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """一键流水线：ED 基准 → 校检 1..5 → 3.2(c)(d) → 3.3 → 图 → 参数戳。
 
 用法：

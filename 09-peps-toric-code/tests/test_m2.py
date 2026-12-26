@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """M2 测试：3.2 拓扑简并——W 表、简并度、(3,4)、错误标记负向测试。"""
 from __future__ import annotations
 

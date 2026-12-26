@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """独立参考实现 3：纠缠熵（eigh(ρ_A) 路线，与 src 的 SVD 路线不同）。
 
 ρ_A = M M†，M = ψ 按区域/补集分块 reshape；S = -Tr ρ ln ρ。

@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """拓展实验 2：MPS 压缩 —— SVD 截断 vs 变分压缩。
 
 - SVD 截断：逐步（左→右）做 SVD 并截到 χ'，每刀局部最优（Eckart–Young）。

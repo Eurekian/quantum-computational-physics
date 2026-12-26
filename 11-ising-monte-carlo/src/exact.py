@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """exact.py -- independent exact/near-exact references.
 
 * 1D chain: analytic finite-N periodic partition function.

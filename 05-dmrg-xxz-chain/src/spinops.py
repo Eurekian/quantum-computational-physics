@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """单格点自旋-1/2 算符（2x2 常量矩阵）。
 
 局部基序约定（standard conventions）：矩阵指标 0 = 自旋向上

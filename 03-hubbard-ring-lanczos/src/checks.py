@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """校检登记器：每条校检记录「校检什么、针对哪类错误、期望、实测、结论」。
 
 用法：

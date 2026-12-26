@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """pytest 配置：把项目根/src 加入 sys.path（使 `import itebd` 可用）+ 注册 slow marker。"""
 
 import os

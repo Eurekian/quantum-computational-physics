@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """图件生成（第5步图件关的前置；每张图的数据均来自 results/ 的 csv）"""
 from __future__ import annotations
 import math

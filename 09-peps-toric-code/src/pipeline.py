@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """一键全流程：3.1–3.4 核心 + 6 条校检 + 3 个拓展，产出 results/*.json 与图。
 
 数据文件不含墙钟时间（约定 C13，保证重跑逐字节一致）；耗时/内存写入

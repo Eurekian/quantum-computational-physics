@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """mutant 注入测试：为校检矩阵 #16（校检有效性元检验）提供弹药。
 
 对每个合法 mutant（drop_J2 / flip_sign / add_wrap）验证：

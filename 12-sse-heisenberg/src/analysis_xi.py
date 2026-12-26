@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Optional item 2: finite-ring, equal-time AF second-moment length.
 
 Run as a script to regenerate derived tables and figure; importing is inert.

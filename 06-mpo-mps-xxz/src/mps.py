@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """MPS 左正则形式：逐次 SVD 扫描（核心实验 4，标准构造 方法）。
 
 要点（conventions M3 锁定）：

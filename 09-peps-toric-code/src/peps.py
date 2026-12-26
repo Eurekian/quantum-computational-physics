@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Toric code 基态的 PEPS 构造与精确收缩（规格 3.1，式(3)；约定 C6）。
 
 张量：

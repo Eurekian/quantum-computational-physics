@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """拓展实验 3：第一激发态（正交投影）。
 
 约束 ⟨X|ψ0⟩ = 0 的正确实现（基准实验拓展实验 3 的要点）：

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Density-channel DQMC with conditional resampling of time blocks.
 
 No ED or finite-step averages enter the kernel. One sweep visits each site

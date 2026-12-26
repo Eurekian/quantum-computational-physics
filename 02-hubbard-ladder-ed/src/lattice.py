@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """2×3 开边界梯子几何模块。
 
 格点编号与坐标（r_i = (i mod 3, i // 3)）：

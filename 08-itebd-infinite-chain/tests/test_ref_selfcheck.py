@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """ref_impl 自校准（不 import src）——独立实现，再拿它对拍 src。
 
 覆盖：

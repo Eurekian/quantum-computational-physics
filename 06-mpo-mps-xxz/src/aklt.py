@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """AKLT 态与母哈密顿量（拓展实验 3 + 附加问）。
 
 约定：自旋1 局域基 (|+1>,|0>,|-1>) = (0,1,2)；ε 与 A 张量用规格原式（不归一化，

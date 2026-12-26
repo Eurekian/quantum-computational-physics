@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """M5 测试：三个拓展——编织相位、boundary MPS、4^g 规范论计数。"""
 from __future__ import annotations
 

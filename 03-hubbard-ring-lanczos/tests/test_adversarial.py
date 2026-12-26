@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """test_adversarial.py — 对抗测试（故意注入缺陷以验证校验有效性）。
 
 对 8 类故意破坏，验证「对应校检必须失败（记录失败值）、改回后必须恢复」：

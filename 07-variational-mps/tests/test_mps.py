@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """MPS 核心测试：C5（正则形式）、C6/C6'（期望值恒等式与归一化）、C7（N=2 逐元素 +
 维数边界）、B1/B3/B4（方法学锚点）、mutant 破坏实验、观测量。"""
 import numpy as np

@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """带参数戳的结果写出与复现性工具（C-Q/V2）。
 
 JSON 键排序+缩进2（逐字节可复现，不含时间戳）；MD 人读表；SHA256 manifest。

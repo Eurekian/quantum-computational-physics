@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """M6 拓展与额外结果（附加分）：
   拓展实验 1  g = 0.3, 0.4, 0.428, 0.45, 0.5 扫描（对称分支主线 + generic 分支的 ⟨σz⟩ 破缺图）
         + 关联长度 ξ（额外量，回答"要看清相变应算什么"）

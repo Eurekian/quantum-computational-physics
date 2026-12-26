@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """oracle.py — 独立参考实现（与 src/ 完全解耦的校验路径）。
 
 设计原则：

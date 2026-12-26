@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """production.py -- parameter grid, independent chains, resumable storage.
 
 Determinism: each chain is a pure function of (L, T, seed).  Raw series are

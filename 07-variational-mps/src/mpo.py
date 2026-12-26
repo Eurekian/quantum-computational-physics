@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """MPO 模块：有限状态机构造（D_mpo=6）、稠密化、路径计数、算符 Schmidt 秩。
 
 锁定约定（K6）：W[j] 形状 (D_mpo, d, D_mpo, d)，指标 (a=左键, s=bra/输出,

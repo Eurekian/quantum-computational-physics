@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """ising_core.py -- 2D square-lattice / 1D chain Ising Metropolis engine.
 
 Conventions (frozen, see model conventions):

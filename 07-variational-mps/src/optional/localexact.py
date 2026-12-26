@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """精确局域空间工具（拓展模块共用）。
 
 给定 MPS 与一个块（1-site 或 2-site），把"该块张量"到"整条链矢量"的线性映射

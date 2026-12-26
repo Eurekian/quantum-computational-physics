@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """五个标准态（核心实验 4）与随机态，整数基输出（L2 约定：b_j=1=↑，格点 j=比特 j）。
 
 qubit 记号 ↔ 自旋方向（conventions 疑义 vi 锁定）：qubit-1 = b=1 = ↑。

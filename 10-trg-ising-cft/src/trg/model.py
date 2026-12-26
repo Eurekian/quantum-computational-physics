@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """初始张量与模型常数（约定 P1-P3, 见 refs/conventions.md）"""
 from __future__ import annotations
 import math

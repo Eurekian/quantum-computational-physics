@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """M3 测试：3.3 激发态——z 粒子对、激发能、弦不可观测（校检4）。"""
 from __future__ import annotations
 

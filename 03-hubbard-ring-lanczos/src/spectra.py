@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """谱函数计算：加/减法谱、alpha^2 权重、矩校检、总态密度 rho(omega - mu)。
 
 计算流程：

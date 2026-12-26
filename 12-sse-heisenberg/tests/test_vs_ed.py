@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Checks C2/C3/C8: N=8,10 SSE vs full-spectrum ED at the temperature grid."""
 import numpy as np
 import pytest

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """确定性 IO：参数戳、JSON/Markdown 写出、浮点格式化。
 
 约定（standard conventions）：一切输出确定可复现——不含时间戳、键排序、

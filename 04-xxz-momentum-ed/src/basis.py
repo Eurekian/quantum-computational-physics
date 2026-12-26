@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Basis-state representation for the spin-1/2 ring (module conventions).
 
 Bit conventions (model definition, standard conventions):

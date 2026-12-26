@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """tests/test_block.py —— 块算符与超块层测试。
 
 核心思路：所有对照量都在**本文件内**用独立构造（本地常量矩阵 + 显式

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """src itebd.model 对拍 ref_impl（C9 独立互验）+ mutant 退化点语义锁定。"""
 
 import numpy as np

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """errors.py -- autocorrelation time (Sokal window), data blocking,
 per-chain and multi-chain error estimates.
 

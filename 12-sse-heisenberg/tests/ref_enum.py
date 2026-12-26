@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Exact enumeration of the fixed-M SSE measure for tiny systems.
 
 Not a sampler: every operator string and every initial state is summed with its

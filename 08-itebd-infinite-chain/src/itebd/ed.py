@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """OBC 有限链精确对角化（ED）—— 核心步骤 的独立对照方法 / 校检 6。
 
 基矢约定（约定）：整数 s 的第 j 位 b_j = (s >> j) & 1，

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """观测量计算 —— 对应核心步骤 与拓展实验 3。
 
   - 窗口法（主线）：E/site、⟨σx_i⟩、⟨σz_i⟩ 逐格点用窗口张量期望值（约定）；

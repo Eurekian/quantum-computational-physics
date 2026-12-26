@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Every injected defect must make its designated check fail.
 
 This is the complementarity test: a check that passes with a wrong engine is

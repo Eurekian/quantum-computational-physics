@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """独立精确对角化（ED）模块。
 
 基矢约定（K1/K2）：整数 s = sum_j b_j 2^j，b_j=1 为向上；kron 链以格点 N-1 为

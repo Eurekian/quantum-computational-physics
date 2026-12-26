@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """主流程：一次完成全部 8 项物理量计算与自检。
 
 用法：python3 src/run_physics.py（任意当前目录；干净内核一次跑通）

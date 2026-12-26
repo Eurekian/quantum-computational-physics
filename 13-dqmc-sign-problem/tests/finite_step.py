@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Independent 4-site Fock traces at finite step. Run python3 tests/finite_step.py."""
 from pathlib import Path
 import json

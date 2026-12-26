@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """校检6：src sparse ED（itebd.ed）与 ref dense ED（numpy.linalg.eigh）零共享互验。"""
 
 import numpy as np

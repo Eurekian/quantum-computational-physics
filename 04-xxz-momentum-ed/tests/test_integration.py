@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Integration tests: two independent routes to the same spectrum (C09) and
 the per-block translation eigenvalue (C10), conventions stage B.
 

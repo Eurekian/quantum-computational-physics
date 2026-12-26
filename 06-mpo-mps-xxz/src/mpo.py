@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """有限状态机（FSM）构造 XXZ 链的 MPO（核心实验 1/2、校检 2/3、拓展实验 1）。
 
 设计原则（规划表 §1）：**Edge 边表是唯一真源**——W 张量、路径枚举（paths.py）、

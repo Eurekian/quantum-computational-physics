@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """精确参考量：暴力配分函数、小环面精确收缩、Onsager 自由能（约定 P1, P11）"""
 from __future__ import annotations
 import math

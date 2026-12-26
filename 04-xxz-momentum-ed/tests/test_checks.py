@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Tests for src/checks.py: REFERENCE constants, the C01-C17 registry and
 CHECKS.md generation (conventions, stage A)."""
 

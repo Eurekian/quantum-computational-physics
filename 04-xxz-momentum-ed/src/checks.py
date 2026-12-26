@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """Check registry: every numerical claim of the algorithm step an independent,
 non-trivial verification (model definition: "a check that would still pass
 with a wrong H is not a check").

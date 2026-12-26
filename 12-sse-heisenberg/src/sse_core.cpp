@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: CC-BY-NC-SA-4.0
+// Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 // SSE core for S=1/2 Heisenberg model (1D chain & 2D square, PBC).
 // Conventions are frozen in model conventions.
 //

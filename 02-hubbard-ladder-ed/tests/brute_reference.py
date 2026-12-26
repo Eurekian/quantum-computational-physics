@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# Copyright (c) 2026 Eurekian (https://eurekian.github.io) — Non-Commercial Study Only
+
 """tests/brute_reference.py — 独立 4096 维蛮力参照实现（仅用于测试校验）。
 
 独立性设计：
